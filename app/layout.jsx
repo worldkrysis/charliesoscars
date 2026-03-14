@@ -4,9 +4,10 @@ import { Header } from '../components/header';
 
 export const metadata = {
     title: {
-        template: '%s | Netlify',
-        default: 'Netlify Starter'
-    }
+        template: '%s',
+        default: 'The Charlies — Live Ballot'
+    },
+    description: 'Live event ballot — make your picks and compete for the most correct guesses!'
 };
 
 export default function RootLayout({ children }) {
